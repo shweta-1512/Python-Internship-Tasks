@@ -328,6 +328,52 @@ Each day includes relevant tasks, solutions, programs, and project work.
 - Success Message Display
 - Travel Inquiry Form Development
 
+### Day 25 — Routing & Destination Details
+
+- React Router page navigation
+- Destination detail pages with dynamic route parameters
+- About page and not-found page
+- Invalid destination handling
+
+### Day 26 — Destination Listing & Details
+
+- Detailed destination information from local data
+- Attractions, best time to visit, estimated budget and travel information
+- View Details navigation from destination cards
+- Invalid destination ID handling
+
+### Day 27 — Local Data Management
+
+- Destination and package data organized as local JSON
+- Dynamic rendering from local data
+- Empty states for unavailable or filtered results
+- Structured data that is easy to extend
+
+### Day 28 — Tour Packages Module
+
+- Package details, duration, price, destination and highlights
+- Filters by price and trip duration
+- Sorting by price
+- Package detail view
+
+### Day 29 — Favorites Functionality
+
+- Save and remove favorite destinations
+- Persist favorite IDs in browser `localStorage`
+- Favorites page with an empty state
+
+### Day 30 — Home Page & Travel Dashboard UI
+
+- Travel-focused hero carousel and featured content
+- Featured destinations, popular packages and category links
+- Promotional trip-planning section
+- Summary cards calculated from local data
+- Clear navigation to the main portal sections
+
+### Project Status — Days 21–30
+
+**Complete and up to date.** Days 21–30 are implemented together in the single frontend project at [`Smart-Travel-Tourism-Portal`](./Smart-Travel-Tourism-Portal/README.md). The portal uses React, Vite, React Router, local JSON/mock data and browser `localStorage`; it does not require a backend or database.
+
 ---
 
 ## Repository Structure
@@ -357,6 +403,7 @@ Python-Internship-Tasks/
 ├── Day_22/  # React Components & Props Task and Answer
 ├── Day_23/  # React State, Search & Filters Task and Answer
 ├── Day_24/  # Travel Inquiry Form & Validation Task and Answer
+├── Smart-Travel-Tourism-Portal/  # Single React project covering Days 21–30
 │
 └── README.md
 

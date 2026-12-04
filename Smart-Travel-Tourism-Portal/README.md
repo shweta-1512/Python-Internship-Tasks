@@ -1,6 +1,8 @@
-# Day 21 — Smart Travel & Tourism Portal
+# Smart Travel & Tourism Portal — SafarSathi
 
 Frontend-only React application built with React and Vite.
+
+> **Project status: Days 21–30 complete and up to date.** All ten day-wise tasks are part of this single React project.
 
 ## Day 21 Scope
 - Project setup with Vite + React
@@ -38,7 +40,7 @@ This Day 21 starter uses local/mock data only. No backend or database.
 
 ## Day-wise Project Status
 
-This folder is the single Smart Travel & Tourism Portal project for Days 21–30.
+This folder is the single SafarSathi Smart Travel & Tourism Portal project for Days 21–30. The day-wise tasks build on the same application; they are not separate projects.
 
 - Day 21: Vite/React setup, reusable header/footer, home page, and folder layout.
 - Day 22: Local destination data, reusable destination listing/card, and reusable package card.
