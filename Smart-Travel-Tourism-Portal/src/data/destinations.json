@@ -1,0 +1,314 @@
+[
+  {
+    "slug": "swiss-alps",
+    "name": "Swiss Alps",
+    "country": "SWITZERLAND",
+    "location": "Switzerland, Europe",
+    "region": "Europe",
+    "estimatedPrice": 87900,
+    "description": "Quiet peaks, alpine air and endless trails.",
+    "longDescription": "Spend your days among dramatic mountain peaks, clear alpine lakes, and welcoming villages. The Swiss Alps are a year-round escape for scenic rail journeys, walking trails, and fresh mountain air.",
+    "image": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1000&q=85",
+    "attractions": [
+      "Jungfraujoch and the Aletsch Glacier",
+      "Lauterbrunnen Valley waterfalls",
+      "Lake Lucerne and mountain railways"
+    ],
+    "bestTime": "June to September for hiking; December to March for snow sports.",
+    "travelInfo": "Fly into Zurich or Geneva, then connect by train. Swiss public transport is a convenient way to reach mountain towns.",
+    "budget": "₹87,900 per person for a sample 5-day trip; flights and season can change the total.",
+    "images": [
+      "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1000&q=85",
+      "https://images.unsplash.com/photo-1532093716743-7d850e8bd053?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1636668170706-ad6ce59bb3f5?auto=format&fit=crop&w=1400&q=85"
+    ]
+  },
+  {
+    "slug": "bali",
+    "name": "Bali",
+    "country": "INDONESIA",
+    "location": "Indonesia, Southeast Asia",
+    "region": "Asia",
+    "estimatedPrice": 58900,
+    "description": "A tropical rhythm of temples and coastlines.",
+    "longDescription": "Find a balance of coast and culture in Bali. Visit peaceful temples, explore lush inland landscapes, and finish the day beside the ocean.",
+    "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1000&q=85",
+    "attractions": [
+      "Uluwatu Temple and coastal cliffs",
+      "Ubud rice terraces",
+      "Seminyak and Nusa Dua beaches"
+    ],
+    "bestTime": "April to October for drier weather.",
+    "travelInfo": "Fly to Ngurah Rai International Airport in Denpasar. Taxis and pre-booked drivers are common ways to get around.",
+    "budget": "₹58,900 per person for a sample 5-day trip; international flights may be extra.",
+    "images": [
+      "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1000&q=85",
+      "https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1682406187130-84561b4e0e78?auto=format&fit=crop&w=1400&q=85"
+    ]
+  },
+  {
+    "slug": "amalfi-coast",
+    "name": "Amalfi Coast",
+    "country": "ITALY",
+    "location": "Southern Italy, Europe",
+    "region": "Europe",
+    "estimatedPrice": 72900,
+    "description": "Colourful villages along the blue Mediterranean.",
+    "longDescription": "Follow the Mediterranean coastline past pastel villages, quiet coves, and terraced lemon groves. The Amalfi Coast is made for relaxed days and memorable views.",
+    "image": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1000&q=85",
+    "attractions": [
+      "Positano hillside lanes",
+      "Amalfi Cathedral",
+      "Ravello gardens and sea views"
+    ],
+    "bestTime": "May to June or September for warm weather and fewer peak-season crowds.",
+    "travelInfo": "Reach Naples by air or rail, then continue by ferry, bus, or pre-booked transfer along the coast.",
+    "budget": "₹72,900 per person for a sample 5-day trip; transport and accommodation vary by season.",
+    "images": [
+      "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1000&q=85",
+      "https://images.unsplash.com/photo-1568282167464-cb0d811b05c2?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1632851853275-7882469dfe99?auto=format&fit=crop&w=1400&q=85"
+    ]
+  },
+  {
+    "slug": "goa",
+    "name": "Goa",
+    "country": "INDIA",
+    "location": "Goa, India",
+    "region": "Asia",
+    "estimatedPrice": 18900,
+    "description": "Warm beaches, colourful markets, and relaxed coastal days.",
+    "longDescription": "Enjoy a relaxed coastal break with beach time, Portuguese-influenced architecture, lively markets, and local Goan food.",
+    "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1000&q=85",
+    "attractions": [
+      "Baga and Palolem beaches",
+      "Old Goa churches",
+      "Fontainhas heritage quarter"
+    ],
+    "bestTime": "November to February for comfortable beach weather.",
+    "travelInfo": "Fly to Goa International Airport or Manohar International Airport; local taxis and rentals connect popular areas.",
+    "budget": "₹18,900 per person for a sample 3-day trip, excluding travel to Goa.",
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1000&q=85",
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1400&q=85"
+    ]
+  },
+  {
+    "slug": "kyoto",
+    "name": "Kyoto",
+    "country": "JAPAN",
+    "location": "Kyoto, Japan",
+    "region": "Asia",
+    "estimatedPrice": 98500,
+    "description": "A thoughtful blend of historic streets and quiet gardens.",
+    "longDescription": "Explore Kyoto’s historic lanes, garden paths, and traditional tea houses. Seasonal colour and local craft make each visit feel distinct.",
+    "image": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=85",
+    "attractions": [
+      "Fushimi Inari Shrine",
+      "Arashiyama Bamboo Grove",
+      "Kiyomizu-dera Temple"
+    ],
+    "bestTime": "March to May for spring or October to November for autumn colour.",
+    "travelInfo": "Take the Shinkansen to Kyoto Station from Tokyo or Osaka. City buses and trains serve major sights.",
+    "budget": "₹98,500 per person for a sample 5-day trip; flights and accommodation affect the total.",
+    "images": [
+      "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=85",
+      "https://images.unsplash.com/photo-1595894427194-998804656179?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1564903955735-4cd3dfcfdfb9?auto=format&fit=crop&w=1400&q=85"
+    ]
+  },
+  {
+    "slug": "kashmir",
+    "name": "Kashmir",
+    "country": "INDIA",
+    "location": "Srinagar, India",
+    "region": "Asia",
+    "estimatedPrice": 39900,
+    "description": "Dal Lake, shikara rides, and Himalayan mountain views.",
+    "longDescription": "Take in Srinagar’s lake scenery from a shikara, stay aboard a traditional houseboat, and explore the gardens and mountain viewpoints around the valley.",
+    "image": "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=1000&q=85",
+    "attractions": [
+      "Dal Lake shikara ride",
+      "Mughal Gardens in Srinagar",
+      "Gulmarg mountain scenery"
+    ],
+    "bestTime": "March to October for gardens and valley views; December to February for snow.",
+    "travelInfo": "Fly to Srinagar Airport. Arrange local transfers in advance for journeys between Srinagar, Gulmarg, and Pahalgam.",
+    "budget": "₹39,900 per person for a sample 5-day trip; seasonal transport and stays vary.",
+    "images": [
+      "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=1000&q=85",
+      "https://images.unsplash.com/photo-1674970985392-963ec3060b45?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=1400&q=85"
+    ]
+  },
+  {
+    "slug": "ladakh",
+    "name": "Ladakh",
+    "country": "INDIA",
+    "location": "Ladakh, India",
+    "region": "Asia",
+    "estimatedPrice": 44900,
+    "description": "High mountain passes and the vivid blue waters of Pangong Lake.",
+    "longDescription": "Discover a high-altitude landscape of mountain passes, quiet monasteries, and wide-open valleys. Pangong Lake’s changing blue shades make a memorable stop.",
+    "image": "https://images.unsplash.com/photo-1667597916946-74cfcbf7a92d?auto=format&fit=crop&w=1000&q=85",
+    "attractions": [
+      "Pangong Lake",
+      "Nubra Valley and Diskit Monastery",
+      "Leh Palace"
+    ],
+    "bestTime": "June to September, when most high-altitude roads are generally accessible.",
+    "travelInfo": "Fly to Leh or travel by seasonal road routes. Allow time to acclimatize to the altitude and check current access conditions.",
+    "budget": "₹44,900 per person for a sample 6-day trip; flights and road transfers may be extra.",
+    "images": [
+      "https://images.unsplash.com/photo-1667597916946-74cfcbf7a92d?auto=format&fit=crop&w=1000&q=85",
+      "https://images.unsplash.com/photo-1674187219704-be3cd35a80b7?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1585649939621-507679adc2d3?auto=format&fit=crop&w=1400&q=85"
+    ]
+  },
+  {
+    "slug": "kerala",
+    "name": "Kerala Backwaters",
+    "country": "INDIA",
+    "location": "Alappuzha, India",
+    "region": "Asia",
+    "estimatedPrice": 29900,
+    "description": "A slow houseboat journey through palm-lined waterways.",
+    "longDescription": "Cruise Kerala’s calm backwaters past coconut palms and village life. This easygoing escape pairs a houseboat stay with local food and lush scenery.",
+    "image": "https://images.unsplash.com/photo-1621713745398-28bb5b45b223?auto=format&fit=crop&w=1000&q=85",
+    "attractions": [
+      "Alappuzha backwater cruise",
+      "Kumarakom bird sanctuary",
+      "Marari Beach"
+    ],
+    "bestTime": "October to March for cooler, drier days.",
+    "travelInfo": "Reach Alappuzha by rail or via Kochi airport. Confirm houseboat pickup and overnight details before travel.",
+    "budget": "₹29,900 per person for a sample 4-day trip; houseboat type changes the cost.",
+    "images": [
+      "https://images.unsplash.com/photo-1621713745398-28bb5b45b223?auto=format&fit=crop&w=1000&q=85",
+      "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1593693401060-9fc28cf9e368?auto=format&fit=crop&w=1400&q=85"
+    ]
+  },
+  {
+    "slug": "jaipur",
+    "name": "Jaipur",
+    "country": "INDIA",
+    "location": "Rajasthan, India",
+    "region": "Asia",
+    "estimatedPrice": 16900,
+    "description": "Pink sandstone palaces, lively bazaars, and royal history.",
+    "longDescription": "Explore Jaipur’s grand forts, colourful bazaars, and distinctive pink sandstone architecture. The city offers a rich introduction to Rajasthan’s craft and history.",
+    "image": "https://images.unsplash.com/photo-1578999935853-4ec5fa6c1f60?auto=format&fit=crop&w=1000&q=85",
+    "attractions": [
+      "Hawa Mahal",
+      "Amber Fort",
+      "City Palace and Jantar Mantar"
+    ],
+    "bestTime": "October to March for milder sightseeing weather.",
+    "travelInfo": "Jaipur is connected by airport, rail, and road. Auto-rickshaws, taxis, and local buses serve the city.",
+    "budget": "₹16,900 per person for a sample 3-day trip, excluding travel to Jaipur.",
+    "images": [
+      "https://images.unsplash.com/photo-1578999935853-4ec5fa6c1f60?auto=format&fit=crop&w=1000&q=85",
+      "https://images.unsplash.com/photo-1524230507669-5ff97982bb5e?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1667300376656-e5d2cc288918?auto=format&fit=crop&w=1400&q=85"
+    ]
+  },
+  {
+    "slug": "paris",
+    "name": "Paris",
+    "country": "FRANCE",
+    "location": "Paris, France",
+    "region": "Europe",
+    "estimatedPrice": 125000,
+    "description": "Riverside walks, landmark architecture, and classic cafés.",
+    "longDescription": "Spend time along the Seine, visit celebrated museums and neighbourhood cafés, and take in the city’s landmark architecture at an easy pace.",
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1000&q=85",
+    "attractions": [
+      "Eiffel Tower and Seine riverbanks",
+      "Louvre Museum",
+      "Montmartre and Sacré-Cœur"
+    ],
+    "bestTime": "April to June or September to October for pleasant city walks.",
+    "travelInfo": "Fly into Charles de Gaulle or Orly. Metro and RER trains connect the airport areas with central Paris.",
+    "budget": "₹1,25,000 per person for a sample 5-day trip; airfare and accommodation can change the estimate.",
+    "images": [
+      "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1000&q=85",
+      "https://images.unsplash.com/photo-1720985695274-a904a6b72233?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1570908129669-00d8c97a5322?auto=format&fit=crop&w=1400&q=85"
+    ]
+  },
+  {
+    "slug": "santorini",
+    "name": "Santorini",
+    "country": "GREECE",
+    "location": "Cyclades, Greece",
+    "region": "Europe",
+    "estimatedPrice": 110000,
+    "description": "Whitewashed cliffside villages overlooking the Aegean Sea.",
+    "longDescription": "Wander the lanes of Oia, follow the island’s cliffside paths, and enjoy wide views of the Aegean from Santorini’s volcanic coastline.",
+    "image": "https://images.unsplash.com/photo-1597670993418-096b1efd3f4b?auto=format&fit=crop&w=1000&q=85",
+    "attractions": [
+      "Oia village viewpoints",
+      "Fira to Oia coastal walk",
+      "Akrotiri archaeological site"
+    ],
+    "bestTime": "May to June or September for warm days outside the busiest period.",
+    "travelInfo": "Fly to Santorini or take a ferry from Athens. Buses connect main towns; reserve peak-season ferries early.",
+    "budget": "₹1,10,000 per person for a sample 5-day trip; ferry or flight choices affect the total.",
+    "images": [
+      "https://images.unsplash.com/photo-1597670993418-096b1efd3f4b?auto=format&fit=crop&w=1000&q=85",
+      "https://images.unsplash.com/photo-1587291751345-d5ccb22d84b8?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1563789031959-4c02bcb41319?auto=format&fit=crop&w=1400&q=85"
+    ]
+  },
+  {
+    "slug": "dubai",
+    "name": "Dubai",
+    "country": "UNITED ARAB EMIRATES",
+    "location": "Dubai, UAE",
+    "region": "Asia",
+    "estimatedPrice": 82900,
+    "description": "Skyline views, desert adventures, and lively souks.",
+    "longDescription": "See Dubai from its soaring skyline to its historic creek. Add a desert outing, explore traditional souks, and enjoy a blend of modern attractions and local culture.",
+    "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1000&q=85",
+    "attractions": [
+      "Burj Khalifa and Downtown Dubai",
+      "Al Fahidi Historic District",
+      "Dubai Creek and traditional souks"
+    ],
+    "bestTime": "November to March for milder outdoor weather.",
+    "travelInfo": "Fly into Dubai International Airport. The Metro serves key areas; taxis and licensed ride services are widely available.",
+    "budget": "₹82,900 per person for a sample 5-day trip; flights and activity choices may be extra.",
+    "images": [
+      "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1000&q=85",
+      "https://images.unsplash.com/photo-1581004089744-afec0123376c?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1400&q=85"
+    ]
+  },
+  {
+    "slug": "thailand",
+    "name": "Thailand",
+    "country": "THAILAND",
+    "location": "Thailand, Southeast Asia",
+    "region": "Asia",
+    "estimatedPrice": 32999,
+    "description": "Island beaches, lively food markets, and ornate temples.",
+    "longDescription": "Mix coastal island days with colourful city markets and temple visits. Thailand offers a relaxed blend of local food, culture, and tropical scenery.",
+    "image": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1000&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1000&q=85",
+      "https://images.unsplash.com/photo-1766430238270-a0dca4e2ad0d?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1743781509285-5a379ea1e9b2?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "attractions": [
+      "Phi Phi Islands and coastal boat trips",
+      "Bangkok temples and riverside markets",
+      "Chiang Mai night bazaar"
+    ],
+    "bestTime": "November to February for drier weather across many popular routes.",
+    "travelInfo": "Fly into Bangkok or Phuket. Domestic flights, trains, and ferries connect major travel areas; check seasonal boat schedules.",
+    "budget": "₹32,999 per person for a sample 6-day trip; international flights may be extra."
+  }
+]

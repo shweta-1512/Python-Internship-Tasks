@@ -1,0 +1,30 @@
+{
+  "categories": [
+    { "id": "asia", "name": "Asia", "kind": "Destination region" },
+    { "id": "europe", "name": "Europe", "kind": "Destination region" },
+    { "id": "domestic", "name": "Domestic", "kind": "Package type" },
+    { "id": "international", "name": "International", "kind": "Package type" }
+  ],
+  "destinationStatus": {},
+  "packageStatus": {},
+  "users": [
+    { "id": 1, "name": "Aarav Sharma", "email": "aarav@example.com", "registeredAt": "2026-12-03", "status": "Active" },
+    { "id": 2, "name": "Mira Patel", "email": "mira@example.com", "registeredAt": "2026-12-01", "status": "Active" },
+    { "id": 3, "name": "Kabir Mehta", "email": "kabir@example.com", "registeredAt": "2026-11-28", "status": "Inactive" },
+    { "id": 4, "name": "Riya Kulkarni", "email": "riya@example.com", "registeredAt": "2026-11-23", "status": "Active" },
+    { "id": 5, "name": "Anaya Rao", "email": "anaya@example.com", "registeredAt": "2026-11-18", "status": "Active" }
+  ],
+  "offers": [
+    { "id": 1, "title": "Winter Escape", "discount": 20, "validUntil": "2027-01-31", "status": "Active" },
+    { "id": 2, "title": "Early Bird Getaway", "discount": 15, "validUntil": "2026-12-20", "status": "Active" },
+    { "id": 3, "title": "Summer Memories", "discount": 10, "validUntil": "2026-10-31", "status": "Active" },
+    { "id": 4, "title": "Island Special", "discount": 12, "validUntil": "2026-12-15", "status": "Inactive" }
+  ],
+  "activities": [
+    { "id": "a1", "type": "destination", "message": "Kashmir was added to destinations", "time": "Today · 10:42 AM" },
+    { "id": "a2", "type": "package", "message": "Thailand Discovery package was updated", "time": "Today · 9:18 AM" },
+    { "id": "a3", "type": "category", "message": "Europe category was reviewed", "time": "Yesterday · 4:30 PM" },
+    { "id": "a4", "type": "user", "message": "A user account status was changed", "time": "Yesterday · 2:12 PM" },
+    { "id": "a5", "type": "offer", "message": "Winter Escape promotion was created", "time": "Dec 1 · 11:05 AM" }
+  ]
+}

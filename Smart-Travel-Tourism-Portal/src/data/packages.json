@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "name": "Bali Escape",
+    "location": "Bali, Indonesia",
+    "category": "International",
+    "duration": "5 Days · 4 Nights",
+    "price": 24999,
+    "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1000&q=85",
+    "description": "Discover tropical beaches, beautiful temples and relaxing island life.",
+    "highlights": [
+      "Ubud rice terraces",
+      "Uluwatu sunset",
+      "Seminyak beach time"
+    ],
+    "destinationSlug": "bali",
+    "images": [
+      "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1000&q=85",
+      "https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1682406187130-84561b4e0e78?auto=format&fit=crop&w=1400&q=85"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Swiss Adventure",
+    "location": "Switzerland",
+    "category": "International",
+    "duration": "7 Days · 6 Nights",
+    "price": 89999,
+    "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1000&q=85",
+    "description": "Explore breathtaking Swiss mountains, alpine villages and scenic lakes.",
+    "highlights": [
+      "Alpine rail journey",
+      "Mountain village stay",
+      "Lake views"
+    ],
+    "destinationSlug": "swiss-alps",
+    "images": [
+      "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1000&q=85",
+      "https://images.unsplash.com/photo-1532093716743-7d850e8bd053?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1636668170706-ad6ce59bb3f5?auto=format&fit=crop&w=1400&q=85"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Goa Getaway",
+    "location": "Goa, India",
+    "category": "Domestic",
+    "duration": "3 Days · 2 Nights",
+    "price": 9999,
+    "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1000&q=85",
+    "description": "Enjoy sunny beaches, sunsets and a relaxing coastal holiday.",
+    "highlights": [
+      "Old Goa heritage",
+      "Coastal sunset",
+      "Local seafood"
+    ],
+    "destinationSlug": "goa",
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1000&q=85",
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1400&q=85"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Dubai Explorer",
+    "location": "Dubai, UAE",
+    "category": "International",
+    "duration": "5 Days · 4 Nights",
+    "price": 39999,
+    "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1000&q=85",
+    "description": "Experience iconic skyscrapers, desert adventures and luxury.",
+    "highlights": [
+      "Burj Khalifa skyline",
+      "Desert safari",
+      "Dubai Creek souks"
+    ],
+    "destinationSlug": "dubai",
+    "images": [
+      "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1000&q=85",
+      "https://images.unsplash.com/photo-1581004089744-afec0123376c?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1400&q=85"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Kashmir Paradise",
+    "location": "Kashmir, India",
+    "category": "Domestic",
+    "duration": "6 Days · 5 Nights",
+    "price": 18999,
+    "image": "https://images.unsplash.com/photo-1683557027360-3011046b22bf?auto=format&fit=crop&fm=jpg&q=85&w=1000",
+    "description": "Discover Kashmir valleys, beautiful lakes and snow-covered landscapes.",
+    "highlights": [
+      "Dal Lake shikara",
+      "Gulmarg scenery",
+      "Mughal gardens"
+    ],
+    "destinationSlug": "kashmir",
+    "images": [
+      "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=1000&q=85",
+      "https://images.unsplash.com/photo-1674970985392-963ec3060b45?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=1400&q=85"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Thailand Discovery",
+    "location": "Thailand",
+    "category": "International",
+    "duration": "6 Days · 5 Nights",
+    "price": 32999,
+    "image": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1000&q=85",
+    "description": "Discover tropical islands, Thai culture, beaches and city adventures.",
+    "highlights": [
+      "Island boat trip",
+      "Thai food tour",
+      "Temple visit"
+    ],
+    "destinationSlug": "thailand",
+    "images": [
+      "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1000&q=85",
+      "https://images.unsplash.com/photo-1766430238270-a0dca4e2ad0d?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1743781509285-5a379ea1e9b2?auto=format&fit=crop&w=1400&q=85"
+    ]
+  }
+]

@@ -1,0 +1,3 @@
+export default function AdminDataTable({ columns, rows, rowKey, emptyMessage = 'No matching records found.' }) {
+  return <div className="admin-table-scroll"><table className="admin-table"><thead><tr>{columns.map((column) => <th key={column.key}>{column.label}</th>)}</tr></thead><tbody>{rows.length ? rows.map((row, index) => <tr key={rowKey ? rowKey(row) : row.id ?? index}>{columns.map((column) => <td key={column.key}>{column.render ? column.render(row) : row[column.key]}</td>)}</tr>) : <tr><td className="admin-table-empty" colSpan={columns.length}>{emptyMessage}</td></tr>}</tbody></table></div>
+}
