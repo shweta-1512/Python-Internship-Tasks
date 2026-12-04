@@ -281,7 +281,7 @@ Each day includes relevant tasks, solutions, programs, and project work.
 - Frontend and Backend Integration
 - Project Structure and Application Development
 
-### Day 21 — Smart Travel & Tourism Portal (Wanderly)
+### Day 21 — Smart Travel & Tourism Portal (SafarSathi)
 
 - React.js with Vite
 - Component-Based UI Development
@@ -399,7 +399,7 @@ Python-Internship-Tasks/
 ├── Day-17/  # Django REST Framework & Student APIs
 ├── Day-18/  # Database Connectivity & Student CRUD API
 ├── Day_20/  # EduSphere Student Management Portal
-├── Day_21/  # Smart Travel & Tourism Portal (Wanderly)
+├── Day_21/  # Smart Travel & Tourism Portal (SafarSathi)
 ├── Day_22/  # React Components & Props Task and Answer
 ├── Day_23/  # React State, Search & Filters Task and Answer
 ├── Day_24/  # Travel Inquiry Form & Validation Task and Answer
