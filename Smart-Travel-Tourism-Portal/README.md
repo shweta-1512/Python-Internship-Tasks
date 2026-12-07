@@ -6,7 +6,7 @@ Frontend-only React application built with React and Vite.
 
 ## Live Demo
 
-[Open SafarSathi](https://safarsathi-seven.vercel.app/)
+[Open SafarSathi](https://safersathi-byshwetamulage.vercel.app/)
 
 ## Day 21 Scope
 - Project setup with Vite + React

@@ -12,7 +12,7 @@ Each day includes relevant tasks, solutions, programs, and project work.
 
 ## Live Demo — SafarSathi
 
-[Open the Smart Travel & Tourism Portal](https://safarsathi-seven.vercel.app/)
+[Open the Smart Travel & Tourism Portal](https://safersathi-byshwetamulage.vercel.app/)
 
 ---
 
