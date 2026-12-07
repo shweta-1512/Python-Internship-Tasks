@@ -4,6 +4,10 @@ Frontend-only React application built with React and Vite.
 
 > **Project status: Days 21–30 complete and up to date.** All ten day-wise tasks are part of this single React project.
 
+## Live Demo
+
+[Open SafarSathi](https://safarsathi-seven.vercel.app/)
+
 ## Day 21 Scope
 - Project setup with Vite + React
 - Planned folders for components, pages, data, assets and styles

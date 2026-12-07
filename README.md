@@ -10,6 +10,10 @@ The main purpose of this repository is to document my learning journey and pract
 
 Each day includes relevant tasks, solutions, programs, and project work.
 
+## Live Demo — SafarSathi
+
+[Open the Smart Travel & Tourism Portal](https://safarsathi-seven.vercel.app/)
+
 ---
 
 ## Day-wise Internship Tasks
